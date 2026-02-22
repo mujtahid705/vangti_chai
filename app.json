@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "expo_test",
-    "slug": "expo_test",
+    "name": "vangti_chai",
+    "slug": "vangti_chai",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "expotest",
     "userInterfaceStyle": "automatic",
